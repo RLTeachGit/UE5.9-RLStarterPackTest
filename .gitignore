@@ -1,0 +1,25 @@
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.idea/
+.vscode/
+
+# Plugin generated folders
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# IDE / project files (regenerated)
+*.sln
+*.xcworkspace
+*.xcodeproj
+*.code-workspace
+
+# Compiled / OS
+*.pdb
+*.dSYM
+.DS_Store
+Thumbs.db

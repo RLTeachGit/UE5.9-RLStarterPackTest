@@ -1,0 +1,4 @@
+# Treat Unreal assets as binary (no diff/merge)
+*.uasset binary
+*.umap binary
+*.uasset filter=lfs diff=lfs merge=lfs -text
